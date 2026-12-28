@@ -1,0 +1,63 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+<title>Unequip Swords and Shields</title>
+<defs>
+ <radialGradient id="ground" cx=".46" cy=".36" r=".75">
+  <stop stop-color="#3c70a9"/><stop offset=".58" stop-color="#273e72"/><stop offset="1" stop-color="#111832"/>
+ </radialGradient>
+ <linearGradient id="gold" x2=".28" y2="1">
+  <stop stop-color="#fff5b0"/><stop offset=".45" stop-color="#ffce55"/><stop offset="1" stop-color="#db722c"/>
+ </linearGradient>
+ <linearGradient id="silver" x2=".32" y2="1">
+  <stop stop-color="white"/><stop offset=".50" stop-color="#d8f6ff"/><stop offset="1" stop-color="#77a6c4"/>
+ </linearGradient>
+ <linearGradient id="ivory" x2=".22" y2="1">
+  <stop stop-color="#fffef0"/><stop offset=".6" stop-color="#ffe4a3"/><stop offset="1" stop-color="#e39b54"/>
+ </linearGradient>
+ <linearGradient id="crimson" x2=".25" y2="1">
+  <stop stop-color="#ff8264"/><stop offset=".4" stop-color="#ef4348"/><stop offset="1" stop-color="#ab2047"/>
+ </linearGradient>
+ <linearGradient id="aqua" x2=".34" y2="1">
+  <stop stop-color="#c1fffb"/><stop offset=".45" stop-color="#50ebdd"/><stop offset="1" stop-color="#148bba"/>
+ </linearGradient>
+ <linearGradient id="blue" x2=".31" y2="1">
+  <stop stop-color="#75edff"/><stop offset=".43" stop-color="#3a8ee0"/><stop offset="1" stop-color="#4037a1"/>
+ </linearGradient>
+ <path id="glint" d="M0 -9 Q1 -1.5 7 0 Q1 1.4 0 9 Q-1 1.4 -7 0 Q-1 -1.5 0 -9Z"/>
+</defs>
+<rect width="128" height="128" fill="url(#ground)"/>
+<g fill="none" stroke="#67c8ff" opacity=".21">
+ <path d="M64 5 123 64 64 123 5 64Z" stroke-width=".8"/>
+ <circle cx="64" cy="64" r="52" stroke-width="1.25"/>
+ <circle cx="64" cy="64" r="49" stroke-dasharray="1 5.414"/>
+</g>
+<g fill="#67c8ff" opacity=".85">
+ <path id="facet" d="M8 8H22L15 10 10 15 8 22Z"/>
+ <use xlink:href="#facet" transform="rotate(90 64 64)"/>
+ <use xlink:href="#facet" transform="rotate(180 64 64)"/>
+ <use xlink:href="#facet" transform="rotate(270 64 64)"/>
+</g>
+<g stroke="#11142b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<!-- Sword, scalloped shield and removal mark -->
+<g transform="translate(3 2) rotate(44 64 61) translate(0 -3) scale(1 1.08)">
+ <path d="M56 84V16L64 -1 72 16V84Z" fill="url(#silver)"/>
+ <path d="M64 6 69.8 17V78H64Z" fill="#6990b5" stroke="none"/>
+ <path d="M59 21V66" stroke="white" stroke-width="1.8"/>
+ <rect x="58.4" y="81" width="11.2" height="29" rx="4" fill="#7254af"/>
+ <path d="m60 92 8 -4m-8 12 8 -4m-8 11 8 -4" stroke="#ad9be8" stroke-width="2.3"/>
+ <path d="M54 109 64 103 74 109 69 117H59Z" fill="url(#gold)"/>
+ <path d="M39 78 49 73 64 77 79 73 89 78 84 87 76 82 64 86 52 82 44 87Z" fill="url(#gold)"/>
+</g>
+<g transform="translate(9 -1) scale(.86)">
+<path d="M20 40Q41 38 56 26 70 38 92 40L90 67Q88 89 56 106 23 89 22 67Z" fill="#0d1733" stroke-width="5"/>
+<path d="M20 37Q41 35 56 23 70 35 92 37L90 64Q88 86 56 103 23 86 22 64Z" fill="url(#gold)"/>
+<path d="M28 44Q43 42 56 33 68 42 84 44L82 63Q81 80 56 94 32 80 30 63Z" fill="url(#blue)" stroke-width="2.6"/>
+<path d="M56 35V92Q79 78 80 63L82 46Q68 44 56 35Z" fill="#18367f" opacity=".58" stroke="none"/>
+<path d="M33 53V48Q44 46 50 42" stroke="#c6faff" fill="none" stroke-width="2.4"/>
+<path d="M56 44 61 58 73 62 61 66 56 81 51 66 39 62 51 58Z" stroke-width="2.2" fill="url(#ivory)"/>
+</g>
+<circle cx="91" cy="89" r="23" fill="url(#crimson)" stroke-width="4.3"/>
+<path d="M74 81Q80 69 95 71" fill="none" stroke="#ffba8d" stroke-width="2.5"/>
+<rect x="76.5" y="84.5" width="29" height="9" rx="2.5" fill="#fff6de" stroke="none"/>
+<use xlink:href="#glint" transform="translate(26 26) scale(.93)" stroke="none" fill="#fff5b7"/>
+</g>
+</svg>

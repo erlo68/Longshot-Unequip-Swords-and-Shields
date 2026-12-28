@@ -1,0 +1,20 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+id = "erlo68/unequip-swords-and-shields"
+name = "Unequip Swords and Shields"
+version = "0.1.0"
+author = "erlo68"
+license = "GPL-3.0-or-later"
+description = "Remove your sword, shield or both by pressing A on equipped items in the Equipment menu. Press A again to put them back on. Works for child and adult Link."
+sourceCode = "https://github.com/erlo68/Longshot-Unequip-Swords-and-Shields"
+icon = "media/icon.png"
+images = ["media/cover.png", "media/equipped.png", "media/unequipped.png"]
+longDescription = "DESCRIPTION.md"
+api = "0.1"
+runtime = "js"
+entry = "src/main.ts"
+permissions = ["state.write"]
+requires = ["items.setClearOnReselect"]
+multiplayer = "all"
+
+[game]
+builds = ["*"]
