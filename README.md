@@ -1,5 +1,7 @@
 # Unequip Swords and Shields
 
+**Requires [Longshot Nightly 2047](https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2047-df9eb0f4) or newer.** [Stable 4.3.1](https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.3.1) is missing the Equipment API this mod uses. If you play on Stable, wait for the next Stable release that includes [Equipment card support](https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/4777).
+
 Take off your sword or shield with **A** in Longshot’s Equipment menu. You can remove both, keep one equipped or switch straight to another item.
 
 ![From left to right, Link with a sword and shield and then with both removed](mod/media/cover.png)
@@ -20,7 +22,7 @@ Both child and adult Link can leave the slots empty. The items stay in your inve
 
 ## Install
 
-You need a Longshot build with [Equipment card support](https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/4777) (`items.setClearOnReselect`).
+The launcher checks for `items.setClearOnReselect` before the mod can run.
 
 1. [Download the mod for Longshot](https://github.com/erlo68/Longshot-Unequip-Swords-and-Shields/releases/download/v0.1.0/erlo68.unequip-swords-and-shields_0.1.0.lsmod).
 2. In the launcher, choose **Mods → Add mods → Add a file** and select the intact `.lsmod` file.
